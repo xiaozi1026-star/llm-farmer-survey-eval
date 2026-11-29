@@ -1,0 +1,24 @@
+# Secrets & Environment
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Runtime outputs from local runs
+results/runtime_output/
+
+# Restricted / Raw Survey Data (NEVER commit respondent-level survey data)
+*farmers100*.csv
+*错例*.csv
+*原始回答*.jsonl
+*.xlsx
+*.xls
+*.dta
+*.sav
+
+# OS files
+.DS_Store
+Thumbs.db
